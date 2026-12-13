@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "control-asistencia",
+    "slug": "control-asistencia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "asistencia",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "output": "single"
+    },
+    "plugins": ["expo-router"]
+  }
+}
